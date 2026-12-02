@@ -1,3 +1,5 @@
+import DeepAgentProjectPage from './DeepAgentProject.jsx'
+import CamelliaProjectPage from './CamelliaProject.jsx'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -15,6 +17,8 @@ const projects = [
   { id:'neon-museum', index:'01', title:'WA WU AI PLATFORM', cn:'挖物AI平台', tags:['AI 产品','品牌与界面','2025'], tone:'acid', description:'围绕 AI 创作工具的平台体验，完成产品视觉、核心界面与品牌表达的一体化设计。', metrics:['完整产品视觉','核心界面体系','AI 创作体验'], featuredCover:'/projects/woowu-ai/project-cover.jpg' },
   { id:'flux-interface', index:'02', title:'BAIMENG LIFE ARK', cn:'佰孟生命方舟', tags:['品牌设计','生命科技','2025'], tone:'ice', description:'以生命科技与未来生态为核心，建立兼具理性秩序与情感温度的品牌视觉系统。', metrics:['品牌识别系统','多场景延展','视觉内容规范'], featuredCover:'/projects/baimeng-life-ark/project-cover.jpg' },
   { id:'echo-character', index:'03', title:'WOOWU IP VISUAL DESIGN', cn:'挖物IP视觉设计', tags:['品牌 IP','视觉规范','IP SYSTEM'], tone:'violet', description:'围绕挖物品牌角色与应用场景，构建具备识别度、延展性与数字化表达的 IP 视觉系统。', metrics:['角色视觉设定','IP 规范系统','多场景应用延展'], featuredCover:'/projects/woowu-ip/featured-cover.png' },
+  { id:'camellia-agent-hub', index:'04', title:'CAMELLIA AGENT HUB', cn:'茶花电商智能体平台', tags:['FDE 服务','智能体系统','AGENT HUB'], tone:'ice', description:'以 FDE 驻场方式切入茶花电商部门，用智能体替换重复人工工作，并以统一平台与开放 API 打通分散系统、沉淀团队知识。', metrics:['场景智能体落地','知识库沉淀','多系统连接'] },
+  { id:'woowu-deepagent', index:'05', title:'WOOWU DEEPAGENT', cn:'挖物DeepAgent设计', tags:['智能体架构','Agent to Agent','DEEPAGENT'], tone:'violet', description:'参与挖物电商生产端 DeepAgent 的整体与架构设计：Agent to Agent 协作、Skill 调用与自生成、长期记忆，并以画布右侧对话框作为用户主入口。', metrics:['Agent 架构设计','Skill 自生成机制','长期记忆体系'], featuredCover:'/projects/woowu-deepagent/ui-canvas.png' },
 ]
 
 const baimengCaseImages = [
@@ -163,7 +167,7 @@ function FolderProject({project,navigate}){
   return <button className={`folder-project tone-${project.tone} ${project.featuredCover?'has-project-cover':''}`} ref={card} onMouseMove={move} onMouseLeave={reset} onClick={()=>navigate(`/project/${project.id}`)}><div className="folder-stage"><div className="project-sheet">{project.featuredCover?<img src={project.featuredCover} alt={`${project.cn}项目封面`}/>:<><div className="sheet-grid"/><span>{project.index}</span><strong>{project.title}</strong><i>{project.cn}</i><div className="sheet-object"/></>}</div><div className="folder-back"><span>精选项目 / {project.tags[2]}</span></div><div className="folder-front"><div className="folder-tab">项目经历 {project.index}</div><h4 className="folder-project-title">{project.cn}<small>{project.title}</small></h4><div className="folder-info"><div><span>{project.tags[0]}</span><span>{project.tags[1]}</span></div><Arrow diagonal/></div></div></div><div className="project-caption"><h3>{project.title}</h3><span>{project.cn}</span></div></button>
 }
 
-function Featured({navigate}){return <section className="section featured" id="featured"><div className="section-label"><span>02</span> 项目经历 / PROJECT EXPERIENCE</div><div className="section-head bilingual-head"><h2>项目经历<small>PROJECT EXPERIENCE</small></h2><p>通过三个代表性项目，呈现我在 AI 产品、生命科技品牌与 IP 视觉设计中的思考与执行。</p></div><div className="folder-grid">{projects.map(project=><FolderProject key={project.id} project={project} navigate={navigate}/>)}</div></section>}
+function Featured({navigate}){return <section className="section featured" id="featured"><div className="section-label"><span>02</span> 项目经历 / PROJECT EXPERIENCE</div><div className="section-head bilingual-head"><h2>项目经历<small>PROJECT EXPERIENCE</small></h2><p>通过五个代表性项目，呈现我在 AI 产品、智能体架构、企业智能体、生命科技品牌与 IP 视觉设计中的思考与执行。</p></div><div className="folder-grid">{projects.map(project=><FolderProject key={project.id} project={project} navigate={navigate}/>)}</div></section>}
 
 function PortfolioMedia({item,alt,className='',controls=false,preview=false,viewer=false}){
   if(item.type==='video'){
@@ -246,7 +250,9 @@ function OpeningSequence(){
           body.style.overflow=''
           page.classList.remove('is-opening')
           setVisible(false)
-          ScrollTrigger.refresh()
+          if(route==='project/camellia-agent-hub'){gsap.timeline().from('.cm-back',{x:-30,autoAlpha:0,duration:.9,ease:'power3.out'}).from('.cm-cover-copy > *',{y:70,autoAlpha:0,duration:1.2,stagger:.1,ease:'power4.out'},.1).from('.cm-cover-art',{clipPath:'inset(0 0 100% 0)',duration:1.5,ease:'power4.inOut'},.3);gsap.utils.toArray('.cm-section').forEach(s=>gsap.from(s.querySelectorAll('.cm-head > *, .cm-facts > *, .cm-pains > *, .cm-layers > *, .cm-phases > *, .cm-kpis > *, .cm-reviews > *, .cm-figure'),{y:60,autoAlpha:0,duration:1.1,stagger:.08,ease:'power4.out',scrollTrigger:{trigger:s,start:'top 75%',once:true}}))}
+        if(route==='project/woowu-deepagent'){gsap.timeline().from('.cm-back',{x:-30,autoAlpha:0,duration:.9,ease:'power3.out'}).from('.cm-cover-copy > *',{y:70,autoAlpha:0,duration:1.2,stagger:.1,ease:'power4.out'},.1).from('.da-shot',{clipPath:'inset(0 0 100% 0)',duration:1.6,ease:'power4.inOut'},.3);gsap.utils.toArray('.cm-section').forEach(s=>gsap.from(s.querySelectorAll('.cm-head > *, .cm-pains > *, .cm-layers > *, .cm-kpis > *, .cm-reviews > *, .cm-figure, .da-flow > *, .da-skill > *, .da-loop'),{y:60,autoAlpha:0,duration:1.1,stagger:.08,ease:'power4.out',scrollTrigger:{trigger:s,start:'top 75%',once:true}}))}
+        ScrollTrigger.refresh()
         }
       })
       gsap.set('.site-header',{y:-38,autoAlpha:0})
@@ -355,6 +361,8 @@ function ProjectPage({id,navigate}){
   if(project.id==='neon-museum')return <WoowuProjectPage project={project} next={next} navigate={navigate}/>
   if(project.id==='flux-interface')return <BaimengProjectPage project={project} next={next} navigate={navigate}/>
   if(project.id==='echo-character')return <WoowuIpProjectPage project={project} next={next} navigate={navigate}/>
+  if(project.id==='camellia-agent-hub')return <CamelliaProjectPage project={project} next={next} navigate={navigate} Header={Header} Arrow={Arrow}/>
+  if(project.id==='woowu-deepagent')return <DeepAgentProjectPage project={project} next={next} navigate={navigate} Header={Header} Arrow={Arrow}/>
   return <div className={`detail-page tone-${project.tone}`}><Header navigate={navigate}/><main><section className="detail-hero"><button className="back-link" onClick={()=>navigate('/',{restoreHomeScroll:true})}><span>←</span> 返回作品索引</button><div className="detail-title"><span>精选项目 / {project.index}</span><h1>{project.title}</h1><p>{project.cn}</p></div><div className="detail-art"><div className="detail-orb"/><div className="detail-grid"/><b>{project.index}</b></div><div className="detail-meta">{project.tags.map(tag=><span key={tag}>{tag}</span>)}</div></section><section className="detail-intro section"><div className="section-label"><span>01</span> 项目概述 / OVERVIEW</div><h2>{project.description}</h2><div className="metrics">{project.metrics.map(metric=><div key={metric}>{metric}</div>)}</div></section><section className="case-grid section">{[1,2,3,4].map(item=><div className={`case-visual visual-${item}`} key={item}><span>0{item} / 视觉研究</span><i/></div>)}</section><section className="next-project"><p>下一个项目 / NEXT</p><button onClick={()=>navigate(`/project/${next.id}`)}>{next.title} <Arrow/></button></section></main></div>
 }
 

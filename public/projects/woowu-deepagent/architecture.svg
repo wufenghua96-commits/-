@@ -1,0 +1,89 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1040' width='1600' height='1040'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#5fe3d6'/></marker><marker id='b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#ff7a3d'/></marker></defs>
+<style>
+text{font-family:Inter,'PingFang SC','Microsoft YaHei',sans-serif;fill:#d9e0df}
+.bg{fill:#07090b}
+.band{fill:rgba(255,255,255,.025);stroke:rgba(255,255,255,.12)}
+.lt{font:11px 'DM Mono',monospace;letter-spacing:.14em;fill:#5fe3d6}
+.t1{font-size:16px;font-weight:600}
+.t2{font-size:12px;fill:#98a5a3}
+.ct{font-size:12px;text-anchor:middle;fill:#c8d1cf}
+.box{fill:rgba(255,255,255,.04);stroke:rgba(255,255,255,.3);stroke-width:1.2}
+.hot{fill:rgba(95,227,214,.12);stroke:#5fe3d6;stroke-width:1.4}
+.chip{fill:none;stroke:rgba(255,255,255,.22)}
+.ds{stroke-dasharray:6 6}
+.ln{stroke:rgba(255,255,255,.3);fill:none}
+.ar{stroke:#5fe3d6;stroke-width:1.4;fill:none;marker-end:url(#a)}
+.ar2{stroke:#5fe3d6;stroke-width:1.4;fill:none;marker-start:url(#a);marker-end:url(#a)}
+.arw{stroke:#ff7a3d;stroke-width:1.4;fill:none;stroke-dasharray:6 6;marker-end:url(#b)}
+</style>
+<rect class='bg' width='1600' height='1040'/>
+<text class='lt' x='40' y='36'>WOOWU DEEPAGENT / SYSTEM ARCHITECTURE</text>
+<text class='t2' x='40' y='58'>挖物 DeepAgent 整体架构 · Agent to Agent · Skill 调度与自生成 · 长期记忆</text>
+<rect class='band' x='40' y='80' width='1140' height='170' rx='14'/>
+<text class='lt' x='60' y='106'>L1 · 交互层 INTERACTION</text>
+<rect class='box' x='60' y='125' width='330' height='105' rx='10'/>
+<text class='t1' x='80' y='160'>无限画布 Canvas</text><text class='t2' x='80' y='186'>素材总览 · 框选 · 对比</text><text class='t2' x='80' y='208'>生成结果直接落入画布</text>
+<rect class='hot' x='420' y='125' width='330' height='105' rx='10'/>
+<text class='t1' x='440' y='160'>右侧对话框 Agent Chat</text><text class='t2' x='440' y='186'>主要交互入口 · 用户在此下需求</text><text class='t2' x='440' y='208'>@ 提及 Agent · 上传参考图 · 编辑后重发</text>
+<rect class='box' x='780' y='125' width='370' height='105' rx='10'/>
+<text class='t1' x='800' y='160'>结果与版本</text><text class='t2' x='800' y='186'>多版本管理 · 局部重绘</text><text class='t2' x='800' y='208'>导出 / 发布 · 品牌案例</text>
+<line class='ar2' x1='390' y1='177' x2='420' y2='177'/><line class='ar2' x1='750' y1='177' x2='780' y2='177'/>
+<path class='ar' d='M585 230 V268 H210 V335'/>
+<rect class='band' x='40' y='290' width='1140' height='250' rx='14'/>
+<text class='lt' x='60' y='316'>L2 · 主控层 ORCHESTRATION</text>
+<rect class='hot' x='60' y='335' width='300' height='180' rx='10'/>
+<text class='t1' x='80' y='368'>Main Agent 主控</text><text class='t2' x='80' y='396'>· 意图理解与需求澄清</text><text class='t2' x='80' y='420'>· 任务拆解 / 计划生成</text><text class='t2' x='80' y='444'>· 调度子 Agent 与 Skill</text><text class='t2' x='80' y='468'>· 汇总结果并回写画布</text>
+<rect class='box' x='440' y='335' width='160' height='75' rx='10'/><text class='t1' x='456' y='367'>文案 Agent</text><text class='t2' x='456' y='390'>标题 · 卖点 · 详情文案</text>
+<rect class='box' x='620' y='335' width='160' height='75' rx='10'/><text class='t1' x='636' y='367'>图片 Agent</text><text class='t2' x='636' y='390'>主图 · 场景图 · 品牌视觉</text>
+<rect class='box' x='800' y='335' width='160' height='75' rx='10'/><text class='t1' x='816' y='367'>视频 Agent</text><text class='t2' x='816' y='390'>脚本 · 分镜 · 成片</text>
+<rect class='box' x='980' y='335' width='160' height='75' rx='10'/><text class='t1' x='996' y='367'>审核 Agent</text><text class='t2' x='996' y='390'>合规 · 品牌一致性</text>
+<rect class='hot ds' x='440' y='435' width='700' height='80' rx='10'/>
+<text class='t1' x='460' y='467'>Agent-to-Agent 协作通道</text><text class='t2' x='460' y='492'>任务委派 · 上下文共享 · 结果回传 · 并行执行 · 失败重试</text>
+<line class='ar' x1='360' y1='372' x2='440' y2='372'/><line class='ar2' x1='360' y1='475' x2='440' y2='475'/>
+<line class='ln ds' x1='520' y1='410' x2='520' y2='435'/><line class='ln ds' x1='700' y1='410' x2='700' y2='435'/><line class='ln ds' x1='880' y1='410' x2='880' y2='435'/><line class='ln ds' x1='1060' y1='410' x2='1060' y2='435'/>
+<path class='ar' d='M210 515 V630'/><path class='ar' d='M605 515 V630'/><path class='ar' d='M970 515 V630'/>
+<rect class='band' x='40' y='580' width='1140' height='270' rx='14'/>
+<text class='lt' x='60' y='608'>L3 · 能力层 CAPABILITY</text>
+<rect class='box' x='60' y='630' width='350' height='200' rx='10'/>
+<text class='t1' x='80' y='662'>Skill 库 SKILL LIBRARY</text>
+<rect class='chip' x='80' y='682' width='150' height='28' rx='14'/><text class='ct' x='155' y='701'>品牌全案策划</text>
+<rect class='chip' x='240' y='682' width='150' height='28' rx='14'/><text class='ct' x='315' y='701'>电商主图</text>
+<rect class='chip' x='80' y='720' width='150' height='28' rx='14'/><text class='ct' x='155' y='739'>详情页排版</text>
+<rect class='chip' x='240' y='720' width='150' height='28' rx='14'/><text class='ct' x='315' y='739'>带货视频</text>
+<rect class='chip' x='80' y='758' width='150' height='28' rx='14'/><text class='ct' x='155' y='777'>社媒封面</text>
+<rect class='chip' x='240' y='758' width='150' height='28' rx='14'/><text class='ct' x='315' y='777'>文案改写</text>
+<text class='t2' x='80' y='814'>版本化 · 可复用 · 可共享</text>
+<rect class='hot' x='440' y='630' width='330' height='200' rx='10'/>
+<text class='t1' x='462' y='662'>Skill Generator 自生成</text><text class='t2' x='462' y='686'>按用户需求自动生成新 Skill</text>
+<text class='ct' x='462' y='722' style='text-anchor:start'>01 解析需求与目标</text><text class='ct' x='462' y='748' style='text-anchor:start'>02 编排工具与提示词</text><text class='ct' x='462' y='774' style='text-anchor:start'>03 试跑并校验输出</text><text class='ct' x='462' y='800' style='text-anchor:start'>04 用户确认后入库启用</text>
+<rect class='box' x='800' y='630' width='340' height='200' rx='10'/>
+<text class='t1' x='820' y='662'>生产工具 TOOLS</text>
+<rect class='chip' x='820' y='682' width='140' height='28' rx='14'/><text class='ct' x='890' y='701'>文案生成</text>
+<rect class='chip' x='980' y='682' width='140' height='28' rx='14'/><text class='ct' x='1050' y='701'>图片生成</text>
+<rect class='chip' x='820' y='720' width='140' height='28' rx='14'/><text class='ct' x='890' y='739'>视频生成</text>
+<rect class='chip' x='980' y='720' width='140' height='28' rx='14'/><text class='ct' x='1050' y='739'>素材处理</text>
+<rect class='chip' x='820' y='758' width='140' height='28' rx='14'/><text class='ct' x='890' y='777'>图片编辑</text>
+<rect class='chip' x='980' y='758' width='140' height='28' rx='14'/><text class='ct' x='1050' y='777'>格式适配</text>
+<text class='t2' x='820' y='814'>统一调用 · 积分计量</text>
+<line class='ar' x1='440' y1='730' x2='410' y2='730'/><line class='ar' x1='770' y1='730' x2='800' y2='730'/>
+<path class='ar2' d='M235 830 V920'/><path class='ar2' d='M605 830 V920'/>
+<rect class='band' x='40' y='870' width='1140' height='140' rx='14'/>
+<text class='lt' x='60' y='896'>L4 · 长期记忆 LONG-TERM MEMORY</text>
+<rect class='box' x='60' y='920' width='255' height='70' rx='10'/><text class='t1' x='78' y='950'>用户偏好</text><text class='t2' x='78' y='974'>风格 · 常用参数 · 习惯</text>
+<rect class='box' x='335' y='920' width='255' height='70' rx='10'/><text class='t1' x='353' y='950'>品牌规范</text><text class='t2' x='353' y='974'>色彩 · 字体 · 语气</text>
+<rect class='box' x='610' y='920' width='255' height='70' rx='10'/><text class='t1' x='628' y='950'>历史成果</text><text class='t2' x='628' y='974'>案例 · 版本 · 评价</text>
+<rect class='box' x='885' y='920' width='255' height='70' rx='10'/><text class='t1' x='903' y='950'>Skill 使用记录</text><text class='t2' x='903' y='974'>成功率 · 修正反馈</text>
+<path class='arw' d='M1140 955 H1210 V430 H1140'/>
+<text class='t2' transform='translate(1200 700) rotate(-90)' text-anchor='middle'>记忆读取 / 反哺主控</text>
+<rect class='band' x='1240' y='80' width='320' height='930' rx='14'/>
+<text class='lt' x='1260' y='108'>EXTERNAL · 外部能力</text>
+<rect class='box' x='1260' y='130' width='280' height='80' rx='10'/><text class='t1' x='1280' y='162'>LLM 大模型</text><text class='t2' x='1280' y='188'>推理 · 规划 · 提示词工程</text>
+<rect class='box' x='1260' y='230' width='280' height='80' rx='10'/><text class='t1' x='1280' y='262'>生图模型</text><text class='t2' x='1280' y='288'>主图 · 场景 · 海报</text>
+<rect class='box' x='1260' y='330' width='280' height='80' rx='10'/><text class='t1' x='1280' y='362'>视频模型</text><text class='t2' x='1280' y='388'>图生视频 · 分镜成片</text>
+<rect class='box' x='1260' y='430' width='280' height='80' rx='10'/><text class='t1' x='1280' y='462'>向量数据库</text><text class='t2' x='1280' y='488'>长期记忆检索</text>
+<rect class='box' x='1260' y='530' width='280' height='80' rx='10'/><text class='t1' x='1280' y='562'>素材存储 / CDN</text><text class='t2' x='1280' y='588'>资产与版本</text>
+<rect class='box' x='1260' y='630' width='280' height='80' rx='10'/><text class='t1' x='1280' y='662'>账号与积分</text><text class='t2' x='1280' y='688'>计费 · 权限</text>
+<text class='t2' x='1260' y='760'>能力由平台统一接入，</text><text class='t2' x='1260' y='782'>Agent 通过工具调用，</text><text class='t2' x='1260' y='804'>用户无需关心底层模型。</text>
+<text class='lt' x='40' y='1030'>FIG.01 · WOOWU DEEPAGENT 架构示意</text>
+</svg>
