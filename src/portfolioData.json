@@ -1784,308 +1784,9 @@
     }
   },
   {
-    "id": "game",
-    "no": "04",
-    "zh": "游戏设计",
-    "en": "GAME DESIGN",
-    "color": "#c25a8d",
-    "summary": "游戏海报、角色设定与世界观视觉探索。",
-    "cover": {
-      "name": "诅咒",
-      "width": 1920,
-      "height": 10989,
-      "type": "image",
-      "src": "/portfolio/game/project-01/image-01.jpg",
-      "thumb": "/portfolio/game/project-01/thumb-01.jpg"
-    },
-    "groups": [
-      {
-        "media": [
-          {
-            "name": "诅咒",
-            "width": 1920,
-            "height": 10989,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-01.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-01.jpg"
-          }
-        ],
-        "title": "诅咒",
-        "description": "诅咒 游戏长图项目。",
-        "en": "PROJECT 01 / GAME LONG-FORM DESIGN",
-        "long": true
-      },
-      {
-        "media": [
-          {
-            "name": "动物派对",
-            "width": 1920,
-            "height": 10000,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-02.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-02.jpg"
-          }
-        ],
-        "title": "动物派对",
-        "description": "动物派对 游戏长图项目。",
-        "en": "PROJECT 02 / GAME LONG-FORM DESIGN",
-        "long": true
-      },
-      {
-        "media": [
-          {
-            "name": "海外游戏",
-            "width": 1920,
-            "height": 9562,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-03.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-03.jpg"
-          }
-        ],
-        "title": "海外游戏",
-        "description": "海外游戏 游戏长图项目。",
-        "en": "PROJECT 03 / GAME LONG-FORM DESIGN",
-        "long": true
-      },
-      {
-        "media": [
-          {
-            "name": "天际",
-            "width": 1920,
-            "height": 8500,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-04.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-04.jpg"
-          }
-        ],
-        "title": "天际",
-        "description": "天际 游戏长图项目。",
-        "en": "PROJECT 04 / GAME LONG-FORM DESIGN",
-        "long": true
-      },
-      {
-        "media": [
-          {
-            "name": "角色海报 (3)",
-            "width": 1536,
-            "height": 2740,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-05.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-05.jpg"
-          },
-          {
-            "name": "角色海报 (2)",
-            "width": 1536,
-            "height": 2736,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-06.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-06.jpg"
-          },
-          {
-            "name": "角色海报 (7)",
-            "width": 1760,
-            "height": 2388,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-07.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-07.jpg"
-          },
-          {
-            "name": "角色海报 (1)",
-            "width": 1790,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-08.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-08.jpg"
-          },
-          {
-            "name": "角色海报 (1)",
-            "width": 483,
-            "height": 647,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-09.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-09.jpg"
-          },
-          {
-            "name": "角色海报 (10)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-10.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-10.jpg"
-          },
-          {
-            "name": "角色海报 (2)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-11.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-11.jpg"
-          },
-          {
-            "name": "角色海报 (3)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-12.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-12.jpg"
-          },
-          {
-            "name": "角色海报 (6)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-13.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-13.jpg"
-          },
-          {
-            "name": "角色海报 (8)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-14.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-14.jpg"
-          },
-          {
-            "name": "角色海报 (9)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-15.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-15.jpg"
-          },
-          {
-            "name": "角色海报 (4)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-20.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-20.jpg"
-          },
-          {
-            "name": "角色海报 (5)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-21.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-21.jpg"
-          }
-        ],
-        "title": "游戏视觉海报",
-        "description": "游戏角色海报与主视觉探索。",
-        "en": "PROJECT 05 / GAME VISUAL POSTERS",
-        "long": false
-      },
-      {
-        "media": [
-          {
-            "name": "明日方舟寰宇独奏",
-            "width": 1920,
-            "height": 1080,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-16.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-16.jpg"
-          },
-          {
-            "name": "明日方舟维娜海报",
-            "width": 1920,
-            "height": 1080,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-17.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-17.jpg"
-          },
-          {
-            "name": "明日方舟终末地A",
-            "width": 1920,
-            "height": 1080,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-18.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-18.jpg"
-          },
-          {
-            "name": "星见雅",
-            "width": 1920,
-            "height": 1080,
-            "type": "image",
-            "src": "/portfolio/game/project-01/image-19.jpg",
-            "thumb": "/portfolio/game/project-01/thumb-19.jpg"
-          }
-        ],
-        "title": "游戏平面设计",
-        "description": "游戏平面视觉、主题海报与角色宣传设计。",
-        "en": "PROJECT 06 / GAME GRAPHIC DESIGN",
-        "long": false
-      },
-      {
-        "media": [
-          {
-            "name": "16227069b8d772ec3122746d85a66fa0_750",
-            "width": 483,
-            "height": 647,
-            "type": "image",
-            "src": "/portfolio/game/project-02/image-01.jpg",
-            "thumb": "/portfolio/game/project-02/thumb-01.jpg"
-          },
-          {
-            "name": "09b8fc9657814416da3260577a2d42dc",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-02/image-02.jpg",
-            "thumb": "/portfolio/game/project-02/thumb-02.jpg"
-          },
-          {
-            "name": "679c26537716f2698c97554de32599f7",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-02/image-03.jpg",
-            "thumb": "/portfolio/game/project-02/thumb-03.jpg"
-          },
-          {
-            "name": "730710a0bff7049bbbff04fa52494a04",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-02/image-04.jpg",
-            "thumb": "/portfolio/game/project-02/thumb-04.jpg"
-          },
-          {
-            "name": "华恋",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-02/image-05.jpg",
-            "thumb": "/portfolio/game/project-02/thumb-05.jpg"
-          },
-          {
-            "name": "图片节点 2 (1)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/game/project-02/image-06.jpg",
-            "thumb": "/portfolio/game/project-02/thumb-06.jpg"
-          },
-          {
-            "name": "91e08646bdc7d05e6c62417fba2595fd",
-            "width": 1090,
-            "height": 1443,
-            "type": "image",
-            "src": "/portfolio/game/project-02/image-07.jpg",
-            "thumb": "/portfolio/game/project-02/thumb-07.jpg"
-          }
-        ],
-        "title": "角色",
-        "description": "角色 项目，包含 7 个相关视觉文件。",
-        "en": "PROJECT 07 / GAME CHARACTER DESIGN",
-        "long": false
-      }
-    ],
-    "count": "7 个项目 / 28 个文件"
-  },
-  {
     "summary": "小程序、产品界面与完整交互页面设计。",
     "id": "ui",
-    "no": "05",
+    "no": "04",
     "color": "#168cb7",
     "groups": [
       {
@@ -2159,10 +1860,74 @@
         "description": "问诊 项目，包含 5 个相关视觉或动态文件。",
         "en": "PROJECT 02 / INTERFACE",
         "long": false
+      },
+      {
+        "media": [
+          {
+            "name": "诅咒",
+            "width": 1920,
+            "height": 10989,
+            "type": "image",
+            "src": "/portfolio/ui/project-03/image-01.jpg",
+            "thumb": "/portfolio/ui/project-03/thumb-01.jpg"
+          }
+        ],
+        "title": "诅咒",
+        "description": "诅咒 UI 长图项目。",
+        "en": "PROJECT 03 / INTERFACE",
+        "long": true
+      },
+      {
+        "media": [
+          {
+            "name": "动物派对",
+            "width": 1920,
+            "height": 10000,
+            "type": "image",
+            "src": "/portfolio/ui/project-04/image-01.jpg",
+            "thumb": "/portfolio/ui/project-04/thumb-01.jpg"
+          }
+        ],
+        "title": "动物派对",
+        "description": "动物派对 UI 长图项目。",
+        "en": "PROJECT 04 / INTERFACE",
+        "long": true
+      },
+      {
+        "media": [
+          {
+            "name": "海外游戏",
+            "width": 1920,
+            "height": 9562,
+            "type": "image",
+            "src": "/portfolio/ui/project-05/image-01.jpg",
+            "thumb": "/portfolio/ui/project-05/thumb-01.jpg"
+          }
+        ],
+        "title": "海外游戏",
+        "description": "海外游戏 UI 长图项目。",
+        "en": "PROJECT 05 / INTERFACE",
+        "long": true
+      },
+      {
+        "media": [
+          {
+            "name": "天际",
+            "width": 1920,
+            "height": 8500,
+            "type": "image",
+            "src": "/portfolio/ui/project-06/image-01.jpg",
+            "thumb": "/portfolio/ui/project-06/thumb-01.jpg"
+          }
+        ],
+        "title": "天际",
+        "description": "天际 UI 长图项目。",
+        "en": "PROJECT 06 / INTERFACE",
+        "long": true
       }
     ],
     "en": "INTERFACE",
-    "count": "2 个项目 / 7 个文件",
+    "count": "6 个项目 / 11 个文件",
     "zh": "UI 设计",
     "cover": {
       "width": 1600,
@@ -2175,7 +1940,7 @@
   {
     "summary": "产品短片、内容剪辑、教程与动态视觉实践。",
     "id": "video",
-    "no": "06",
+    "no": "05",
     "color": "#2ca87a",
     "groups": [
       {
@@ -2296,308 +2061,9 @@
     }
   },
   {
-    "id": "video-assets",
-    "no": "07",
-    "zh": "视频资产",
-    "en": "VIDEO ASSETS",
-    "color": "#d95f36",
-    "summary": "视频项目中的封面、分镜与内容资产整理。",
-    "cover": {
-      "name": "资产 (1)",
-      "width": 1792,
-      "height": 2400,
-      "type": "image",
-      "src": "/portfolio/video-assets/project-01/image-01.jpg",
-      "thumb": "/portfolio/video-assets/project-01/thumb-01.jpg"
-    },
-    "groups": [
-      {
-        "media": [
-          {
-            "name": "资产 (1)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-01.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-01.jpg"
-          },
-          {
-            "name": "资产 (25)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-02.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-02.jpg"
-          },
-          {
-            "name": "资产 (28)",
-            "width": 1792,
-            "height": 2400,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-03.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-03.jpg"
-          },
-          {
-            "name": "资产 (21)",
-            "width": 1086,
-            "height": 1448,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-04.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-04.jpg"
-          },
-          {
-            "name": "资产 (23)",
-            "width": 1824,
-            "height": 2302,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-05.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-05.jpg"
-          },
-          {
-            "name": "资产 (24)",
-            "width": 1160,
-            "height": 1356,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-06.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-06.jpg"
-          },
-          {
-            "name": "资产 (13)",
-            "width": 1183,
-            "height": 1329,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-07.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-07.jpg"
-          },
-          {
-            "name": "资产 (30)",
-            "width": 1254,
-            "height": 1254,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-08.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-08.jpg"
-          },
-          {
-            "name": "资产 (4)",
-            "width": 1490,
-            "height": 1056,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-09.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-09.jpg"
-          },
-          {
-            "name": "资产 (10)",
-            "width": 1536,
-            "height": 1024,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-10.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-10.jpg"
-          },
-          {
-            "name": "资产 (27)",
-            "width": 1536,
-            "height": 1024,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-11.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-11.jpg"
-          },
-          {
-            "name": "资产 (29)",
-            "width": 1536,
-            "height": 1024,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-12.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-12.jpg"
-          },
-          {
-            "name": "资产 (15)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-13.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-13.jpg"
-          },
-          {
-            "name": "资产 (2)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-14.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-14.jpg"
-          },
-          {
-            "name": "资产 (20)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-15.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-15.jpg"
-          },
-          {
-            "name": "资产 (31)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-16.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-16.jpg"
-          },
-          {
-            "name": "资产 (32)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-17.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-17.jpg"
-          },
-          {
-            "name": "资产 (34)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-18.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-18.jpg"
-          },
-          {
-            "name": "资产 (6)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-19.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-19.jpg"
-          },
-          {
-            "name": "资产 (7)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-20.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-20.jpg"
-          },
-          {
-            "name": "资产 (8)",
-            "width": 2752,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-21.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-21.jpg"
-          },
-          {
-            "name": "资产 (12)",
-            "width": 2816,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-22.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-22.jpg"
-          },
-          {
-            "name": "资产 (17)",
-            "width": 2816,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-23.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-23.jpg"
-          },
-          {
-            "name": "资产 (18)",
-            "width": 2816,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-24.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-24.jpg"
-          },
-          {
-            "name": "资产 (33)",
-            "width": 2816,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-25.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-25.jpg"
-          },
-          {
-            "name": "资产 (5)",
-            "width": 2816,
-            "height": 1536,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-26.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-26.jpg"
-          },
-          {
-            "name": "资产 (11)",
-            "width": 1698,
-            "height": 926,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-27.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-27.jpg"
-          },
-          {
-            "name": "资产 (14)",
-            "width": 1698,
-            "height": 926,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-28.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-28.jpg"
-          },
-          {
-            "name": "资产 (16)",
-            "width": 1698,
-            "height": 926,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-29.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-29.jpg"
-          },
-          {
-            "name": "资产 (22)",
-            "width": 1698,
-            "height": 926,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-30.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-30.jpg"
-          },
-          {
-            "name": "资产 (9)",
-            "width": 1698,
-            "height": 926,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-31.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-31.jpg"
-          },
-          {
-            "name": "资产 (26)",
-            "width": 1705,
-            "height": 922,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-32.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-32.jpg"
-          },
-          {
-            "name": "资产 (19)",
-            "width": 3168,
-            "height": 1344,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-33.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-33.jpg"
-          },
-          {
-            "name": "资产 (3)",
-            "width": 1928,
-            "height": 816,
-            "type": "image",
-            "src": "/portfolio/video-assets/project-01/image-34.jpg",
-            "thumb": "/portfolio/video-assets/project-01/thumb-34.jpg"
-          }
-        ],
-        "title": "视频资产",
-        "description": "视频资产 项目，包含 34 个相关视觉文件。",
-        "en": "PROJECT 01 / VIDEO ASSETS",
-        "long": false
-      }
-    ],
-    "count": "1 个项目 / 34 个文件"
-  },
-  {
     "summary": "收录早期品牌、视觉与综合设计实践。",
     "id": "legacy",
-    "no": "08",
+    "no": "06",
     "color": "#8c8176",
     "groups": [
       {
